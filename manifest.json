@@ -1,0 +1,19 @@
+{
+  "name": "Perpustakaan Digital SDIT Citra Sahabat",
+  "short_name": "Perpus SDITCS",
+  "description": "Membaca, Berilmu, Berakhlak, dan Menginspirasi.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#064e3b",
+  "theme_color": "#065f46",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "icon-512.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
